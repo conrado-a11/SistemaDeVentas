@@ -1,0 +1,10 @@
+# Carpetas de compilación (Basura)
+build/
+dist/
+target/
+nbproject/private/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.log
